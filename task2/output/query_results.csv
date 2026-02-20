@@ -1,0 +1,9 @@
+﻿id,source_path,file_name,file_ext,snippet,rank
+20,archives/nested.zip::nested/report.xls,report.xls,.xls,"topic	details
+transfer	Банковский перевод подтвержден",-1.6760327733835807
+13,archives/bundle.zip::archives/nested.zip::nested/report.xls,report.xls,.xls,"topic	details
+transfer	Банковский перевод подтвержден",-1.5738617365453356
+8,archives/bundle_compat.rar::archives/nested.zip::nested/report.xls,report.xls,.xls,"topic	details
+transfer	Банковский перевод подтвержден",-1.5425177516054778
+18,archives/bundle_compat.7z::archives/nested.zip::nested/report.xls,report.xls,.xls,"topic	details
+transfer	Банковский перевод подтвержден",-1.5425177516054778

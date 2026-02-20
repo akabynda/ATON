@@ -1,0 +1,52 @@
+﻿source_path,file_name,file_ext,size_bytes,parse_status,content
+spreadsheets/finance.xlsx,finance.xlsx,.xlsx,2045,ok,"service	notes
+portfolio	Клиент оформил инвестиционный портфель. Доходность за квартал составила 12%.
+credit	Кредитная заявка одобрена. Ставка 14.3%, срок 36 месяцев."
+spreadsheets/finance.xls,finance.xls,.xls,256,ok,"service	notes
+risk	Отчет по рискам: волатильность умеренная, рекомендован ребаланс активов.
+loan	Кредитная заявка одобрена. Ставка 14.3%, срок 36 месяцев."
+pdf/memo.pdf,memo.pdf,.pdf,704,ok,"Financial memo: client risk profile updated.
+Payment channel: bank transfer.
+Expected revenue growth: 8 percent."
+archives/bundle_compat.rar::docs/summary.docx,summary.docx,.docx,3685,ok,"Клиент оформил инвестиционный портфель. Доходность за квартал составила 12%.
+Отчет по рискам: волатильность умеренная, рекомендован ребаланс активов."
+archives/bundle_compat.rar::tables/finance.xlsx,finance.xlsx,.xlsx,2045,ok,"service	notes
+portfolio	Клиент оформил инвестиционный портфель. Доходность за квартал составила 12%.
+credit	Кредитная заявка одобрена. Ставка 14.3%, срок 36 месяцев."
+archives/bundle_compat.rar::pdf/memo.pdf,memo.pdf,.pdf,704,ok,"Financial memo: client risk profile updated.
+Payment channel: bank transfer.
+Expected revenue growth: 8 percent."
+archives/bundle_compat.rar::archives/nested.zip::nested/note.txt,note.txt,.txt,89,ok,Вложенный архив: документ о банковском переводе.
+archives/bundle_compat.rar::archives/nested.zip::nested/report.xls,report.xls,.xls,81,ok,"topic	details
+transfer	Банковский перевод подтвержден"
+archives/bundle.zip::docs/summary.docx,summary.docx,.docx,3685,ok,"Клиент оформил инвестиционный портфель. Доходность за квартал составила 12%.
+Отчет по рискам: волатильность умеренная, рекомендован ребаланс активов."
+archives/bundle.zip::tables/finance.xlsx,finance.xlsx,.xlsx,2045,ok,"service	notes
+portfolio	Клиент оформил инвестиционный портфель. Доходность за квартал составила 12%.
+credit	Кредитная заявка одобрена. Ставка 14.3%, срок 36 месяцев."
+archives/bundle.zip::pdf/memo.pdf,memo.pdf,.pdf,704,ok,"Financial memo: client risk profile updated.
+Payment channel: bank transfer.
+Expected revenue growth: 8 percent."
+archives/bundle.zip::archives/nested.zip::nested/note.txt,note.txt,.txt,89,ok,Вложенный архив: документ о банковском переводе.
+archives/bundle.zip::archives/nested.zip::nested/report.xls,report.xls,.xls,81,ok,"topic	details
+transfer	Банковский перевод подтвержден"
+archives/bundle_compat.7z::docs/summary.docx,summary.docx,.docx,3685,ok,"Клиент оформил инвестиционный портфель. Доходность за квартал составила 12%.
+Отчет по рискам: волатильность умеренная, рекомендован ребаланс активов."
+archives/bundle_compat.7z::tables/finance.xlsx,finance.xlsx,.xlsx,2045,ok,"service	notes
+portfolio	Клиент оформил инвестиционный портфель. Доходность за квартал составила 12%.
+credit	Кредитная заявка одобрена. Ставка 14.3%, срок 36 месяцев."
+archives/bundle_compat.7z::pdf/memo.pdf,memo.pdf,.pdf,704,ok,"Financial memo: client risk profile updated.
+Payment channel: bank transfer.
+Expected revenue growth: 8 percent."
+archives/bundle_compat.7z::archives/nested.zip::nested/note.txt,note.txt,.txt,89,ok,Вложенный архив: документ о банковском переводе.
+archives/bundle_compat.7z::archives/nested.zip::nested/report.xls,report.xls,.xls,81,ok,"topic	details
+transfer	Банковский перевод подтвержден"
+archives/nested.zip::nested/note.txt,note.txt,.txt,89,ok,Вложенный архив: документ о банковском переводе.
+archives/nested.zip::nested/report.xls,report.xls,.xls,81,ok,"topic	details
+transfer	Банковский перевод подтвержден"
+reports/summary.doc,summary.doc,.doc,19456,ok,"Клиент оформил инвестиционный портфель. Доходность за квартал составила 12%.
+Отчет по рискам: волатильность умеренная, рекомендован ребаланс активов."
+reports/summary_source.txt,summary_source.txt,.txt,274,ok,"Клиент оформил инвестиционный портфель. Доходность за квартал составила 12%.
+Отчет по рискам: волатильность умеренная, рекомендован ребаланс активов."
+reports/summary.docx,summary.docx,.docx,3685,ok,"Клиент оформил инвестиционный портфель. Доходность за квартал составила 12%.
+Отчет по рискам: волатильность умеренная, рекомендован ребаланс активов."
